@@ -1,0 +1,6 @@
+Sales Dashboard – Key Insights (Replace numbers with your actual results)
+
+1) Trend: Sales increased steadily month-over-month, with the highest spike in <Month/Year>.
+2) Regions: <Top Region> led total sales; <Second Region> was close; <Lowest Region> underperformed.
+3) Categories: <Top Category> contributed the most to revenue, followed by <Second Category>.
+4) Profitability: Profit margin was highest for <Category/Region>; discounts negatively impacted profit in <Area>.
